@@ -1,1 +1,0 @@
-URL DE DIAGRAMA DE CLASES UML: [Link de UML](https://lucid.app/lucidchart/0ddc8334-ac59-47c3-a06d-8f8159e7ee1a/edit?viewport_loc=-1928%2C-806%2C3239%2C1583%2C0_0&invitationId=inv_d9764257-d67f-4924-9426-6d64288274b4)
